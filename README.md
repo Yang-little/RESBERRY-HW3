@@ -6,9 +6,9 @@
 * **Neocities 報告連結**：https://rasberry-jester.neocities.org/RAsberry%20HW3/hw3.html
 * **AI 協作分享連結 (AI Sharing Link)**：https://share.gemini.google/EzqZEK3jgcYy
 * **實車跑道測試影片 (YouTube)**：https://youtube.com/shorts/F5KI_pN_QWQ
-* **車載黑盒子完整錄像 (YouTube)**：[請貼上第二支影片連結]
+* **車載黑盒子完整錄像 (YouTube)**：https://www.youtube.com/watch?v=ojncxxF15ME
 
----
+--
 
 ## 📂 專案資訊架構 (Project Structure)
 ```text
